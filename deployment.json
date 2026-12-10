@@ -1,1 +1,12 @@
-{"site":"meadow-and-market","canonicalUrl":"https://sponsorsorter.com/meadow-and-market/","baselineOnly":true}
+{
+  "site": "meadow-and-market",
+  "input": {
+    "kind": "actions",
+    "id": 16362234989,
+    "bytes": 309217418,
+    "sha256": "abcbeb1f3536f28bebb26a61b42196fe46cd8eb87d5a3ef843e9d1d7486f75e4"
+  },
+  "input_integrity_sha256": "03727047bd2c1ef4882ecc31ad7f2413bb279e8e53c1b51b9ccc0bea35d55b48",
+  "release_tag": "baseline-1c4",
+  "overlays": []
+}
