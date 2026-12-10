@@ -1,10 +1,10 @@
 {
   "site": "meadow-and-market",
   "input": {
-    "kind": "actions",
-    "id": 16362234989,
-    "bytes": 309217418,
-    "sha256": "abcbeb1f3536f28bebb26a61b42196fe46cd8eb87d5a3ef843e9d1d7486f75e4"
+    "kind": "release",
+    "tag": "baseline-1c4",
+    "bytes": 309217280,
+    "sha256": "c1dc6c847a28716509bbb77de9b7d9ecb33d4da49218704d849981efadc4d5a3"
   },
   "input_integrity_sha256": "03727047bd2c1ef4882ecc31ad7f2413bb279e8e53c1b51b9ccc0bea35d55b48",
   "release_tag": "baseline-1c4",
