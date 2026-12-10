@@ -7,7 +7,48 @@
     "sha256": "c1dc6c847a28716509bbb77de9b7d9ecb33d4da49218704d849981efadc4d5a3"
   },
   "input_integrity_sha256": "03727047bd2c1ef4882ecc31ad7f2413bb279e8e53c1b51b9ccc0bea35d55b48",
-  "release_tag": "baseline-1c4",
-  "overlays": [],
+  "release_tag": "meadow280-a4f9e7bc",
+  "overlays": [
+    {
+      "path": "farm-club.css",
+      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "old_sha256": "9db39b2a004bbbf0900297c43a06777e1c1a87000b848a1ef88b5349b1c7dce1",
+      "bytes": 12836,
+      "sha256": "4351eca98592898dcaecd9f06b8081848251f0e9870193e6511c5e974dbbdfc9",
+      "git_blob_sha": "aac14efb41150176d5c5a0b4d19e250c04a70dc8"
+    },
+    {
+      "path": "game.js",
+      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "old_sha256": "5d8e3127091d1079c8b710916f65f22027859c6d6cbe26dc0c20b2dd70026903",
+      "bytes": 246568,
+      "sha256": "d99e68b7ac09133141b04bf39b8c27194193f66075eff4f6ab9976caf3396529",
+      "git_blob_sha": "796d6ebdb51c68cb506ab24dab1b5b8d5307d58c"
+    },
+    {
+      "path": "index.html",
+      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "old_sha256": "3aa24725d965ac0ceba055a46701a1f85ba06573f18ebf6a59b09b0ce46de9dc",
+      "bytes": 15311,
+      "sha256": "107621318ef8e155c7dab3325316be487650558bbd39d189d38bb14f60eb0d75",
+      "git_blob_sha": "05eb7e6874c225dc17dbd8499b1464bb3cc79f24"
+    },
+    {
+      "path": "release.json",
+      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "old_sha256": "0104f7a2d9bae9557fba4035d6e0327dd3f93d8b49a4b5696a8e0f510ef9e078",
+      "bytes": 121,
+      "sha256": "9cb8cacd379a370b06842b3d06f57e9352d425cc856298911f5f47101a45a951",
+      "git_blob_sha": "4515392b6e49e25d63a5be04fb491822d66c1d30"
+    },
+    {
+      "path": "sw.js",
+      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "old_sha256": "10692744a094fb12dbcf7fc32d89318d1f1e3b245e20cf1a59a097d67e8ef5ef",
+      "bytes": 267996,
+      "sha256": "e075424c7cc8af2171125765c1b1e11862dde9d1ff2f1f394cb3d5fc8b0cc064",
+      "git_blob_sha": "6cf4c7e53114bf545ceadeca3b037afd5b11ca95"
+    }
+  ],
   "pipeline": "automatic-pinned-source-v1"
 }
