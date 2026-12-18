@@ -7,7 +7,7 @@
     "sha256": "c1dc6c847a28716509bbb77de9b7d9ecb33d4da49218704d849981efadc4d5a3"
   },
   "input_integrity_sha256": "03727047bd2c1ef4882ecc31ad7f2413bb279e8e53c1b51b9ccc0bea35d55b48",
-  "release_tag": "meadow280-a4f9e7bc",
+  "release_tag": "meadow281-42518263",
   "overlays": [
     {
       "path": "farm-club.css",
@@ -19,35 +19,67 @@
     },
     {
       "path": "game.js",
-      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
       "old_sha256": "5d8e3127091d1079c8b710916f65f22027859c6d6cbe26dc0c20b2dd70026903",
-      "bytes": 246568,
-      "sha256": "d99e68b7ac09133141b04bf39b8c27194193f66075eff4f6ab9976caf3396529",
-      "git_blob_sha": "796d6ebdb51c68cb506ab24dab1b5b8d5307d58c"
+      "bytes": 247279,
+      "sha256": "15f2dc661eb7988919e51d8a4034bbfa10089dc45c8b0dac24268d2cbb718320",
+      "git_blob_sha": "d02638d22537f22476ee900c62fece2f49d24403"
     },
     {
       "path": "index.html",
-      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
       "old_sha256": "3aa24725d965ac0ceba055a46701a1f85ba06573f18ebf6a59b09b0ce46de9dc",
-      "bytes": 15311,
-      "sha256": "107621318ef8e155c7dab3325316be487650558bbd39d189d38bb14f60eb0d75",
-      "git_blob_sha": "05eb7e6874c225dc17dbd8499b1464bb3cc79f24"
+      "bytes": 15446,
+      "sha256": "1bf6aa2f8f5d268a53362cceeb707a8920fd86ffa78623f5aa6032b53ac4f4d1",
+      "git_blob_sha": "4f3d46c9eedb8fa2f4c3d74ee8fd766944298163"
     },
     {
       "path": "release.json",
-      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
       "old_sha256": "0104f7a2d9bae9557fba4035d6e0327dd3f93d8b49a4b5696a8e0f510ef9e078",
-      "bytes": 121,
-      "sha256": "9cb8cacd379a370b06842b3d06f57e9352d425cc856298911f5f47101a45a951",
-      "git_blob_sha": "4515392b6e49e25d63a5be04fb491822d66c1d30"
+      "bytes": 120,
+      "sha256": "27b10cad49f2c87205c0a99e3a1571060ac2cf307af770c02b449b0c2c58f259",
+      "git_blob_sha": "d5ae88353c8e9f4bf0c62f771ea9eaa11497b84b"
     },
     {
       "path": "sw.js",
-      "commit": "a4f9e7bcc85ab5661c8e31e1f0ac24c3f84cc288",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
       "old_sha256": "10692744a094fb12dbcf7fc32d89318d1f1e3b245e20cf1a59a097d67e8ef5ef",
-      "bytes": 267996,
-      "sha256": "e075424c7cc8af2171125765c1b1e11862dde9d1ff2f1f394cb3d5fc8b0cc064",
-      "git_blob_sha": "6cf4c7e53114bf545ceadeca3b037afd5b11ca95"
+      "bytes": 268333,
+      "sha256": "d22bbb6c0faff7c759f832e33e94d929083af4c07bd1ab0f8f1b92780848a679",
+      "git_blob_sha": "3726b34468a8c3f45cd82bd188002b620fe6b4fb"
+    },
+    {
+      "path": "reviews.css",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
+      "old_sha256": "8b433756573533274da893b3535e36db6346cbcab34621e34f9e2804d9a9c267",
+      "bytes": 4001,
+      "sha256": "3d272e32d40fe3c46a6645d195e04c37b241ddce6ff412fbaf26efa4c9c52103",
+      "git_blob_sha": "d4c5073e3978b8d7f049998a5ba7de30c1a60147"
+    },
+    {
+      "path": "invite-core.js",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
+      "old_sha256": null,
+      "bytes": 2517,
+      "sha256": "b7245bf43fb29395854c446758cfe7989e18aab833dee6c219d76be99b7a1bfb",
+      "git_blob_sha": "0da41b619bb08dec29176c0fb239da2857d69486"
+    },
+    {
+      "path": "invites.js",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
+      "old_sha256": null,
+      "bytes": 13043,
+      "sha256": "e960c975851ba1c50e587a307ef2de1354228fb02e1262874a120c0483c8b790",
+      "git_blob_sha": "22ffc6fd501fd43c7097bf74402dda1781ba9f26"
+    },
+    {
+      "path": "invites.css",
+      "commit": "425182633ac1b00fd0e16f6dcaed08e43ac3b5d5",
+      "old_sha256": null,
+      "bytes": 1606,
+      "sha256": "263a9f90985fc99b413b979c56b77942255747baf0e4892bd424a218f79b703e",
+      "git_blob_sha": "e4099a8cd09f605d3dabdcb54d180ba549727680"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
