@@ -7,7 +7,7 @@
     "sha256": "c1dc6c847a28716509bbb77de9b7d9ecb33d4da49218704d849981efadc4d5a3"
   },
   "input_integrity_sha256": "03727047bd2c1ef4882ecc31ad7f2413bb279e8e53c1b51b9ccc0bea35d55b48",
-  "release_tag": "meadow283-72ac0c26",
+  "release_tag": "meadow284-dcb0ae5f",
   "overlays": [
     {
       "path": "farm-club.css",
@@ -19,35 +19,35 @@
     },
     {
       "path": "game.js",
-      "commit": "72ac0c261efb50355346fa755653ea3ad37beb1f",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
       "old_sha256": "5d8e3127091d1079c8b710916f65f22027859c6d6cbe26dc0c20b2dd70026903",
-      "bytes": 247279,
-      "sha256": "4a751c10f99444829e25f0cada1870d398effedeac53728352bc88cda185e383",
-      "git_blob_sha": "a818c11664ab8cb756b5361da6fa20493b5500be"
+      "bytes": 248051,
+      "sha256": "14cbfa5d5de5fcb8e99e103716b61b4da2947b8da7b5cc5441230a8e9d5012f9",
+      "git_blob_sha": "bc9a57b16c48f9092c1609df18a556e5fdb91ccb"
     },
     {
       "path": "index.html",
-      "commit": "72ac0c261efb50355346fa755653ea3ad37beb1f",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
       "old_sha256": "3aa24725d965ac0ceba055a46701a1f85ba06573f18ebf6a59b09b0ce46de9dc",
-      "bytes": 15446,
-      "sha256": "cfa337a9a28f8dfbf0752554f600bb1e8053c6356085622fdc58b964958e6252",
-      "git_blob_sha": "c0320256feae7426160106ea95d4e80c204a78c8"
+      "bytes": 15488,
+      "sha256": "800a8c4853762a80f5b5e1532771d73e81a2a8ed06ab29ff6820f415d1f9bbf3",
+      "git_blob_sha": "1a9917e5db872eae510a6c6bef6b52b90e7d568e"
     },
     {
       "path": "release.json",
-      "commit": "72ac0c261efb50355346fa755653ea3ad37beb1f",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
       "old_sha256": "0104f7a2d9bae9557fba4035d6e0327dd3f93d8b49a4b5696a8e0f510ef9e078",
-      "bytes": 117,
-      "sha256": "172f0c6691b9ea6c8532cab5aff3021a95d3fed2fc43c595e2aa61c206336f17",
-      "git_blob_sha": "972c4dc1844b9337c0d872f75969d2c7ca7c0883"
+      "bytes": 121,
+      "sha256": "2e8f10e723e1eceeea744988b79b8075fda625328176ea938e1f23c9458d824e",
+      "git_blob_sha": "9172a660b9da377036499a73a0a65a31f7fbdc4d"
     },
     {
       "path": "sw.js",
-      "commit": "72ac0c261efb50355346fa755653ea3ad37beb1f",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
       "old_sha256": "10692744a094fb12dbcf7fc32d89318d1f1e3b245e20cf1a59a097d67e8ef5ef",
-      "bytes": 268333,
-      "sha256": "7a5f76d59cd76b6d621e6b4ae75290467c5806c4e51a5c10cdb64f43a7a73c85",
-      "git_blob_sha": "35fe2ec41a3509bc63ae1162d76c9ff74e2dba63"
+      "bytes": 268444,
+      "sha256": "ab9e2a62642b73318304b9f3ef5ca73dd3469597e833f5a3140ea206915d9516",
+      "git_blob_sha": "08223fc59dae0c5ebaff71e5fc56be3e610a0191"
     },
     {
       "path": "reviews.css",
@@ -80,6 +80,22 @@
       "bytes": 2310,
       "sha256": "ebe6227b94ea26e4bf7ecea6624009fe7b7f10d79cc2a0576354a33bc8aa5ec3",
       "git_blob_sha": "0c998cd71cedfcfb60a7d776bae527e5147f5bdc"
+    },
+    {
+      "path": "presence.js",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
+      "old_sha256": null,
+      "bytes": 4322,
+      "sha256": "52df39745cde6ca5589f2cf527a1f9dcc8bd284af28a1bf2b811d5d848c7afa3",
+      "git_blob_sha": "4939086c65a493ef34591fa48250214fb7aa79ab"
+    },
+    {
+      "path": "privacy.html",
+      "commit": "dcb0ae5f369cda816a799b8a02272e46b2249593",
+      "old_sha256": "7835c1ec7490e10b97bb487579889ad5bd7c6345f90b32b08947f1801ac55644",
+      "bytes": 5995,
+      "sha256": "c7479fe263de234c7dfd02c4767b9ca5dd72744966385ea68bdd478339286831",
+      "git_blob_sha": "922e246518d7fda31b15ca6444af91c8441b3ee2"
     }
   ],
   "pipeline": "automatic-pinned-source-v1"
